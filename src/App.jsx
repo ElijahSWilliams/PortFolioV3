@@ -12,7 +12,9 @@ function App() {
   return (
     <div className ="p-[50px] bg-slate-200 h-screen">
       <Header />
-      <About />
+      <main className="mt-[150px] flex w-full">
+        <About />
+      </main>
     </div>
 
       
