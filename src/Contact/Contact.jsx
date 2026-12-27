@@ -22,7 +22,7 @@ export default function Contact() {
 
 
     return (
-        <div className="">
+        <div className="max-w-[1000px] h-[500px] bg-black/20 mx-auto p-8 mt-[150px] rounded-lg">
             <h2 className="mb-6 border-b-2 border-[#777B82] pb-2 text-center text-xl font-bold text-[#F5F5F4]">
                 Contact Me
             </h2>
@@ -48,7 +48,7 @@ export default function Contact() {
                     placeholder="Message"
                     value={formData.message}
                     onChange={handleChange}
-                    className="rounded-lg border border-white/10 bg-[#303237] px-3 py-2 text-[#F5F5F4] placeholder:text-[#777B82]"
+                    className="max-h-[200px] rounded-lg border border-white/10 bg-[#303237] px-3 py-2 text-[#F5F5F4] placeholder:text-[#777B82]"
                 />
                 <button type="submit" className="rounded-lg bg-[#45484F] px-4 py-2 text-[#F5F5F4] hover:bg-[#5A5D63]">
                     Send
