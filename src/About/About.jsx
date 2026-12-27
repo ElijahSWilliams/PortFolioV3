@@ -11,9 +11,9 @@ export default function About() {
         <div className="w-full">
           <p className="text-[16px]">I am a full-stack developer with a passion for creating dynamic and responsive web applications. I have two years of experience building projects using modern web technologies and frameworks.</p>
           <div className="mt-8">Find Me on:
-            <a href="https://github.com/ElijahSWilliams" target="_blank" className="mx-2 text-black-500 hover:underline"><img src={githubLogo} alt="GitHub" className="inline h-[20px] w-[20px]" /></a>
-            <a href="https://www.linkedin.com/" target="_blank" className="mx-2 text-blue-500 hover:underline"><img src={linkedinLogo} alt="LinkedIn" className="inline h-[20px] w-[20px]" /></a>
-            <a href="https://x.com/EliCodes16" target="_blank" className="mx-2 text-blue-500 hover:underline"><img src={XLogo} alt="X" className="inline h-[20px] w-[20px]" /></a>
+            <a href="https://github.com/ElijahSWilliams" target="_blank" rel="noopener noreferrer" className="mx-2 text-black-500 hover:underline"><img src={githubLogo} alt="GitHub" className="inline h-[20px] w-[20px]" /></a>
+            <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" className="mx-2 text-blue-500 hover:underline"><img src={linkedinLogo} alt="LinkedIn" className="inline h-[20px] w-[20px]" /></a>
+            <a href="https://x.com/EliCodes16" target="_blank" rel="noopener noreferrer" className="mx-2 text-blue-500 hover:underline"><img src={XLogo} alt="X" className="inline h-[20px] w-[20px]" /></a>
           </div>
         </div>
       </div>

@@ -4,6 +4,7 @@ import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
 import Header from './Header/Header' 
 import About from './About/About' 
+import Skills from './Skills/Skills' 
 import './App.css'
 
 function App() {
@@ -14,6 +15,7 @@ function App() {
       <Header />
       <main className="mt-[150px] flex w-full">
         <About />
+        <Skills />
       </main>
     </div>
 
