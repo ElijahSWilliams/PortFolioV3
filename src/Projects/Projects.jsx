@@ -8,18 +8,18 @@ const projects = [
   }, 
 
   {
-    name: "JobTracker",
-    description: "A web application to track job applications and their statuses.",
-    technologies: ["React", "ExpressJS", "Vite"],
-    liveUrl: "https://elijahswilliams.github.io/jobTracker/",
+    name: "AWCleaning",
+    description: "A web application for a cleaning service business.",
+    technologies: ["React", "ExpressJS", "NodeJS", "GroqApi","Vite"],
+    liveUrl: "https://elijahswilliams.github.io/awcleaning/",
     githubUrl: "https://github.com/ElijahSWilliams/PortFolioV3"
   }, 
   {
-    name: "JobTracker",
-    description: "A web application to track job applications and their statuses.",
+    name: "Es Support ",
+    description: "A web application to help parents address educational support needs.",
     technologies: ["React", "ExpressJS", "Vite"],
-    liveUrl: "https://elijahswilliams.github.io/jobTracker/",
-    githubUrl: "https://github.com/ElijahSWilliams/PortFolioV3"
+    liveUrl: "",
+    githubUrl: "https://github.com/ElijahSWilliams/ESSITE"
   }
 ]
 
@@ -34,7 +34,7 @@ export default function Projects() {
       ) : (
         <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {projects.map((project) => (
-            <article key={project.name} className="rounded-lg border border-white/10 bg-[#303237] p-6 shadow-md shadow-black/30">
+            <article key={project.name} className="rounded-lg border border-white/10 bg-[#303237] p-6 shadow-md shadow-black/30 hover:shadow-lg motion-safe:transition motion-safe:duration-200 motion-safe:hover:-translate-y-1">
               <h3 className="text-lg font-bold text-[#F5F5F4]">{project.name}</h3>
               <p className="mt-3">{project.description}</p>
               <ul className="mt-4 flex flex-wrap gap-2">
