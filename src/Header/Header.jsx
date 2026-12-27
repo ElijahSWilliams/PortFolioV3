@@ -7,8 +7,8 @@ export default function Header() {
       >
      <h1 className="pl-2 text-base font-bold text-[#F5F5F4] font-[cursive]">Elijah</h1>
         <ul className="flex items-center gap-1 text-sm font-medium text-[#D6D8DB]">
-          <li><a className=" rounded-full px-3 py-2 hover:bg-[#45484F] hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white" href="#home">Home</a></li>
-          <li><a className="rounded-full px-3 py-2 hover:bg-[#45484F] hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white" href="#about">About</a></li>
+{/*           <li><a className=" rounded-full px-3 py-2 hover:bg-[#45484F] hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white" href="#home">Home</a></li>
+          <li><a className="rounded-full px-3 py-2 hover:bg-[#45484F] hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white" href="#about">About</a></li> */}
           <li><a className="rounded-full px-3 py-2 hover:bg-[#45484F] hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white" href="#contact">Contact</a></li>
           <li><a className="rounded-full px-3 py-2 hover:bg-[#45484F] hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white" href="#projects">Projects</a></li>
           <li><a className="rounded-full px-3 py-2 hover:bg-[#45484F] hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white" href="">Resume</a></li>
