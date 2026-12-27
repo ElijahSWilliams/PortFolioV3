@@ -1,27 +1,36 @@
-import { useState } from 'react'
-
 import Header from './Header/Header' 
 import About from './About/About' 
 import Skills from './Skills/Skills' 
+import Contact from './Contact/Contact'
 import Projects from './Projects/Projects'
 import './App.css'
+import { Route, Routes } from 'react-router'
 
 function App() {
-  const [count, setCount] = useState(0)
-
   return (
     <div className ="flex min-h-screen flex-col p-[50px] bg-[#18191B] text-[#D6D8DB]">
       <Header />
       <main className="mt-[50px] w-full">
-        <div className="flex w-full">
-          <About />
-          <Skills />
-        </div>
-        <Projects />
-      </main>
+        {/* Routes */}
+        <Routes>
+          <Route path="/" element={
+            <>
+              <div className="flex w-full">
+                <About />
+                <Skills />
+              </div>
+              <Projects />
+            </>
+          } />
+          <Route path="/contact" element={<Contact />} />
+        </Routes> 
+        {/* End of Routes */}
+      </main> {/* End of main content */}
+
+      {/* Footer */}
       <footer className="mt-auto pt-12 text-center text-sm text-[#A1A1AA]">
         &copy; {new Date().getFullYear()} Elijah Williams
-      </footer>
+      </footer> {/* End of Footer */}
     </div>
 
       
