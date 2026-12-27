@@ -6,7 +6,7 @@ export default function About() {
   return (
     <section className="mx-0 w-[600px] rounded-lg bg-white p-8 shadow-md hover:shadow-lg motion-safe:transition motion-safe:duration-200 motion-safe:hover:-translate-y-1 sm:p-[50px] flex-1" id="about">
       <h2 className="mb-6 text-center font-bold text-xl border-b-2 pb-2">Get to Know Me</h2>
-      <div className="flex w-full flex-col items-center gap-8 text-center">
+      <div className="flex w-full flex-col items-center  text-center">
         <img src={aboutImage} alt="Elijah" className="block h-[280px] w-[280px] rounded-2xl object-cover mt-18 mb-10" />
         <div className="w-full">
           <p className="text-[16px] mb-8">I am a full-stack developer with a passion for creating dynamic and responsive web applications. I have two years of experience building projects using modern web technologies and frameworks.</p>
