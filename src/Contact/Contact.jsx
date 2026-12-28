@@ -1,5 +1,5 @@
 import { useState } from "react"
-
+import emailjs from "@emailjs/browser"
 
 export default function Contact() {
     const [formData, setFormData] = useState({
@@ -18,11 +18,18 @@ export default function Contact() {
     const handleSubmit = (e) => {
         e.preventDefault();
         console.log(formData);
+        /* Call emailjs to send the form data */
+        emailjs.send("service_id", "template_id", formData, "user_id")
+            .then((response) => {
+                console.log("SUCCESS!", response.status, response.text);
+            }, (error) => {
+                console.log("FAILED...", error);
+            });
     }
 
 
     return (
-        <div className="max-w-[1000px] h-[500px] bg-black/20 mx-auto p-8 mt-[150px] rounded-lg">
+        <div className="max-w-[1000px] h-[500px] bg-black/20 mx-auto p-8 mt-[15px] rounded-lg">
             <h2 className="mb-6 border-b-2 border-[#777B82] pb-2 text-center text-xl font-bold text-[#F5F5F4]">
                 Contact Me
             </h2>
