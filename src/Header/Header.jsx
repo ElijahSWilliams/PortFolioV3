@@ -13,7 +13,7 @@ export default function Header() {
           <li><a className="rounded-full px-3 py-2 hover:bg-[#45484F] hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white" href="#about">About</a></li> */}
           <li><Link className="rounded-full px-3 py-2 hover:bg-[#45484F] hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white" to="/">Home</Link></li>
           <li><Link className="rounded-full px-3 py-2 hover:bg-[#45484F] hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white" to="/contact">Contact</Link></li>
-          <li><a className="rounded-full px-3 py-2 hover:bg-[#45484F] hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white" href="/#projects">Projects</a></li>
+          <li><Link className="rounded-full px-3 py-2 hover:bg-[#45484F] hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white" to="/projects">Projects</Link></li>
           {/* <li><a className="rounded-full px-3 py-2 hover:bg-[#45484F] hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white" href="" download={""}>Resume</a></li> */}
         </ul>
       </nav>

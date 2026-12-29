@@ -5,6 +5,7 @@ import Contact from './Contact/Contact'
 import Projects from './Projects/Projects'
 import './App.css'
 import { Route, Routes } from 'react-router'
+import MainProjects from './mainProjects/mainProjects'
 
 function App() {
   return (
@@ -23,6 +24,7 @@ function App() {
             </>
           } />
           <Route path="/contact" element={<Contact />} />
+          <Route path="/projects" element={<MainProjects />} />
         </Routes> 
         {/* End of Routes */}
       </main> {/* End of main content */}
