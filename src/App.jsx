@@ -5,7 +5,7 @@ import Contact from './Contact/Contact'
 import Projects from './Projects/Projects'
 import './App.css'
 import { Route, Routes } from 'react-router'
-import MainProjects from './mainProjects/mainProjects'
+import MainProjects from './MainProjects/MainProjects'
 
 function App() {
   return (

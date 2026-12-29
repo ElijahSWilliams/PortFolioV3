@@ -22,7 +22,8 @@
     technologies: ["React", "ExpressJS", "Vite"],
     liveUrl: "",
     githubUrl: "https://github.com/ElijahSWilliams/ESSITE"
-  }
+  }, 
+
 ] 
 
 
