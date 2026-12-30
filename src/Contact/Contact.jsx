@@ -19,7 +19,7 @@ export default function Contact() {
         e.preventDefault();
         console.log(formData);
         /* Call emailjs to send the form data */
-        emailjs.send("service_id", "template_id", formData, "user_id")
+        emailjs.send("service_649rxkg", "template_uk1t98b", formData, "7cLF-__xOxAdeOZ_d")
             .then((response) => {
                 console.log("SUCCESS!", response.status, response.text);
             }, (error) => {

@@ -4,7 +4,7 @@ export default function MainProjects() {
   return (
     <section className="mt-12" id="main-projects">
       <h2 className="mb-6 border-b-2 border-[#777B82] pb-2 text-center text-xl font-bold text-[#F5F5F4]">
-        Main Projects
+        Current Projects
       </h2>
       <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
       {projects.map((project) => (
