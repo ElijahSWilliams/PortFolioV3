@@ -2,12 +2,17 @@ import { useState } from "react"
 import emailjs from "@emailjs/browser"
 
 export default function Contact() {
-    const [formData, setFormData] = useState({
+//Variables 
+const [status, setStatus] = useState(""); 
+
+ const [formData, setFormData] = useState({
         name: "",
         email: "",
         message: ""
     });
 
+
+    /* Form Handling */
     const handleChange = (e) => {
         setFormData({
             ...formData,
@@ -15,15 +20,26 @@ export default function Contact() {
         })
     }
 
+    /* Form Submission */
     const handleSubmit = (e) => {
         e.preventDefault();
         console.log(formData);
+        /* Validation */
+        if (!formData.name.trim() || !formData.email.trim() || !formData.message.trim()) { 
+            /* If any field is empty, set status to FAILED and return */
+            setStatus("FAILED");
+            return;
+        }
+
+
         /* Call emailjs to send the form data */
         emailjs.send("service_649rxkg", "template_uk1t98b", formData, "7cLF-__xOxAdeOZ_d")
             .then((response) => {
                 console.log("SUCCESS!", response.status, response.text);
+                setStatus("SUCCESS");
             }, (error) => {
                 console.log("FAILED...", error);
+                setStatus("FAILED");
             });
     }
 
@@ -59,7 +75,9 @@ export default function Contact() {
                 />
                 <button type="submit" className="rounded-lg bg-[#45484F] px-4 py-2 text-[#F5F5F4] hover:bg-[#5A5D63]">
                     Send
-                </button>
+                </button> 
+                {status === "SUCCESS" && <p className="text-green-500">Message sent successfully!</p>}
+                {status === "FAILED" && <p className="text-red-500">Failed to send message. Please try again.</p>}
             </form>
         </div>
     )
