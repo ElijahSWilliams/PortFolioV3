@@ -9,7 +9,7 @@ import MainProjects from './MainProjects/MainProjects'
 
 function App() {
   return (
-    <div className ="flex min-h-screen flex-col p-[50px] bg-[#18191B] text-[#D6D8DB]">
+    <div className ="flex min-h-screen flex-col max-[467px]:p-[10px] p-[50px] bg-[#18191B] text-[#D6D8DB]">
       <Header />
       <main className="mt-[50px] w-full">
         {/* Routes */}
