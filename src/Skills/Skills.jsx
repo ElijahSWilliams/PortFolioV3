@@ -8,7 +8,7 @@ export default function Skills() {
   ]
 
   return (
-    <section className="mx-0 w-[600px] rounded-lg border border-white/10 bg-[#303237] p-8 shadow-md shadow-black/30 hover:shadow-lg motion-safe:transition motion-safe:duration-200 motion-safe:hover:-translate-y-1 sm:p-[50px] flex-1 ml-[50px]" id="skills">
+    <section className="mx-0 w-full min-w-0 rounded-lg border border-white/10 bg-[#303237] p-8 shadow-md shadow-black/30 hover:shadow-lg motion-safe:transition motion-safe:duration-200 motion-safe:hover:-translate-y-1 sm:p-[50px] md:flex-1" id="skills">
       <h2 className="mb-6 text-center font-bold text-xl text-[#F5F5F4] border-b-2 border-[#777B82] pb-2">My Skills</h2>
       <div className="flex w-full flex-col items-center gap-3 text-center">
         <p className="text-[16px]">I have experience with a variety of web technologies and frameworks including:</p>

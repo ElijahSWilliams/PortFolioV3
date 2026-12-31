@@ -9,14 +9,14 @@ import MainProjects from './MainProjects/MainProjects'
 
 function App() {
   return (
-    <div className ="flex min-h-screen flex-col max-[467px]:p-[10px] p-[50px] bg-[#18191B] text-[#D6D8DB]">
+    <div className ="flex min-h-screen flex-col min-[467px]:p-[10px] max-[320px]:w-full p-[50px] bg-[#18191B] text-[#D6D8DB]">
       <Header />
       <main className="mt-[50px] w-full">
         {/* Routes */}
         <Routes>
           <Route path="/" element={
             <>
-              <div className="flex w-full">
+              <div className="flex w-full flex-col gap-6 md:flex-row md:gap-[50px]">
                 <About />
                 <Skills />
               </div>

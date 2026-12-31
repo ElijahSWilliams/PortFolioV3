@@ -4,10 +4,10 @@ import linkedinLogo from "../assets/LinkedinLogo.webp"
 import XLogo from "../assets/XLogo.png"
 export default function About() {
   return (
-    <section className="mx-0 w-[600px] rounded-lg border border-white/10 bg-[#303237] p-8 shadow-md shadow-black/30 hover:shadow-lg motion-safe:transition motion-safe:duration-200 motion-safe:hover:-translate-y-1 sm:p-[50px] flex-1" id="about">
+    <section className="mx-0 w-full min-w-0 rounded-lg border border-white/10 bg-[#303237] p-8 shadow-md shadow-black/30 hover:shadow-lg motion-safe:transition motion-safe:duration-200 motion-safe:hover:-translate-y-1 sm:p-[50px] md:flex-1" id="about">
       <h2 className="mb-6 text-center font-bold text-xl text-[#F5F5F4] border-b-2 border-[#777B82] pb-2">Get to Know Me</h2>
       <div className="flex w-full flex-col items-center  text-center">
-        <img src={aboutImage} alt="Elijah" className="block h-[280px] w-[280px] rounded-2xl object-cover mt-18 mb-10" />
+        <img src={aboutImage} alt="Elijah" className="block aspect-square h-auto w-[280px] max-w-full rounded-2xl object-cover mt-18 mb-10" />
         <div className="w-full">
           <p className="text-[16px] mb-8">I am a full-stack developer with a passion for creating dynamic and responsive web applications. I have two years of experience building projects using modern web technologies and frameworks.</p>
           <div className="mt-8">Find me on:
